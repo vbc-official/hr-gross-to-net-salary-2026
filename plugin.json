@@ -1,0 +1,17 @@
+{
+  "name": "hr-gross-to-net-salary-2026",
+  "displayName": "Quy đổi lương Gross sang Net và Net sang Gross chuẩn 2026",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-gross-to-net-salary-2026",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy đổi lương Gross sang Net và Net sang Gross chuẩn 2026 - Tính toán chính xác bảng lương, quy đổi lương Gross sang Net và Net sang Gross theo quy định BHXH | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-gross-to-net-salary-2026 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-gross-to-net-salary-2026"
+  ]
+}
